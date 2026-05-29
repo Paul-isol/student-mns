@@ -1,0 +1,16 @@
+<% content_for :head do %>
+  <!-- Import Premium Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif !important;
+      background: radial-gradient(circle at top left, #f8fafc, #f1f5f9);
+    }
+  </style>
+<% end %>
+<div class="max-w-2xl mx-auto w-full mt-6 mb-16 px-4">
+  <%= render "form", student: @student %>
+</div>
